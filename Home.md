@@ -367,7 +367,7 @@ Anda dapat menambahkan tema *syntax highlighting* sendiri menggunakan *file* XML
 Masukkan *file* XML tersebut ke dalam *folder*:
 
 ```text
-gtksourceview-5/styles
+share/gtksourceview-5/styles
 ```
 
 > [!IMPORTANT]
