@@ -363,9 +363,9 @@ Meskipun *link upload* di dalam catatan sudah dihapus atau halaman catatan telah
 
 ---
 
-### 19. Kustomisasi Tema Syntax Highlighting
+### 19. Kustomisasi Tema (Advanced Custom)
 
-Anda dapat menambahkan tema *syntax highlighting* sendiri menggunakan *file* XML kustom.
+Anda dapat menambahkan tema sendiri menggunakan *file* XML kustom.
 
 *File* XML harus mengikuti format standar XML tema GtkSourceView.
 
