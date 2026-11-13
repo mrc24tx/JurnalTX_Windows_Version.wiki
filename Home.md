@@ -45,7 +45,7 @@ Selanjutnya, buat atau tentukan sebuah *folder* kosong yang akan digunakan sebag
 
 > [!CAUTION]
 > - Jangan menjalankan *file* `JurnalTX.bat` dari luar *folder* `jurnalTX_1-0-0_win64`. Hal tersebut dapat menyebabkan aplikasi kehilangan *path* atau pemetaan fungsi dan *file*-*file* yang diperlukan.
-> - *File* `JurnalTX.bat` adalah launcher dari aplikasi utama dan menyiapkan environment untuk aplikasi. Jangan langsung klik `JurnalTX.exe`.
+> - *File* `JurnalTX.bat` adalah launcher dari aplikasi utama dan menyiapkan environment untuk aplikasi.
 
 **Integrasi dengan menu Windows**
 
