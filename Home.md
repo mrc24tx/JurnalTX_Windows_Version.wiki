@@ -34,8 +34,12 @@ Langkah-langkah:
 2. Ekstrak unduhan.
 3. Masuk ke dalam *folder* `jurnaltx_1.0.0_windows_x64`.
 4. Pindahkan *folder* `jurnalTX_1-0-0_win64` ke direktori yang Anda inginkan.
-5. Lalu, masuk ke dalam *folder* `jurnalTX_1-0-0_win64` dan temukan *file* `JurnalTX.bat` (Tipe: Windows Batch File).
-7. Klik dua kali pada *file* `JurnalTX.bat` untuk menjalankan aplikasi.
+5. Lalu, masuk ke dalam *folder* `jurnalTX_1-0-0_win64` dan temukan *file* `JurnalTX.bat`. Atau jika ekstensi *file* tidak terlihat, *file*-nya bernama `JurnalTX` dengan tipe **Windows Batch File**. *File*-nya terlihat seperti berikut:
+
+   <img width="820" height="42" alt="Screenshot from 2026-11-13 12-00-54" src="https://github.com/user-attachments/assets/b8a2ca3c-e33b-4d60-a6ef-10c28cc40b18" />
+
+
+6. Klik dua kali pada *file* `JurnalTX.bat` untuk menjalankan aplikasi.
 
 Selanjutnya, buat atau tentukan sebuah *folder* kosong yang akan digunakan sebagai tempat penyimpanan seluruh Catatan dan Jurnal Anda.
 
