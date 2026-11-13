@@ -34,7 +34,7 @@ Langkah-langkah:
 2. Ekstrak unduhan.
 3. Masuk ke dalam *folder* `jurnaltx_1.0.0_windows_x64`.
 4. Pindahkan *folder* `jurnalTX_1-0-0_win64` ke direktori yang Anda inginkan.
-5. Lalu, masuk ke dalam *folder* `jurnalTX_1-0-0_win64` dan temukan *file* `JurnalTX.bat`.
+5. Lalu, masuk ke dalam *folder* `jurnalTX_1-0-0_win64` dan temukan *file* `JurnalTX.bat` (Tipe: Windows Batch File).
 7. Klik dua kali pada *file* `JurnalTX.bat` untuk menjalankan aplikasi.
 
 Selanjutnya, buat atau tentukan sebuah *folder* kosong yang akan digunakan sebagai tempat penyimpanan seluruh Catatan dan Jurnal Anda.
@@ -272,15 +272,15 @@ C:\Users\<nama komputer>\AppData\Local\jurnaltx
 ```
 
 > [!NOTE]
-> - Jika anda tidak menemukan *folder* `AppData`, klik `View` di bar atas, klik `Show More`, pilih `Show Hidden`. Kalau *ngga* salah.
-> - Pokoknya intinya, tampilkan hidden files dah.
+> - Jika anda tidak menemukan *folder* `AppData`, klik `View` di bar atas, klik `Show`, pilih `Hidden items`. Kalau *ngga* salah.
+> - Pokoknya intinya, tampilkan hidden files dah, supaya terlihat folder `AppData
 
 Direktori tersebut juga digunakan untuk menyimpan *file* `custom.css` dan `settings.ini`. *Nah*, letakkan *file* PNG nya di situ.
 
 Ketentuan ikon kalender:
 
 - Nama file harus `calendar_icon.png`.
-- Ukuran maksimal 56 × 58 piksel.
+- Ukuran minimal 56 × 58 piksel.
 - Format file PNG.
 
 Anda dapat menggunakan foto pribadi, foto hewan peliharaan, logo anda, foto mantan, foto kekasih yang ngga pernah anggep anda ada, atau gambar lainnya.
