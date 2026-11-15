@@ -32,9 +32,9 @@ Langkah-langkah:
 > [!NOTE]
 > Misal, versi 1.0.0 --> `jurnaltx_1.0.0_windows_x64.zip`
 2. Ekstrak unduhan.
-3. Masuk ke dalam *folder* `jurnaltx_1.0.0_windows_x64`.
+3. Masuk ke dalam *folder* `jurnaltx_v1.0.0_windows_x64`.
 4. Pindahkan *folder* `jurnalTX_1-0-0_win64` ke direktori yang Anda inginkan.
-5. Lalu, masuk ke dalam *folder* `jurnalTX_1-0-0_win64` dan temukan *file* `JurnalTX.bat`. Atau jika ekstensi *file* tidak terlihat, *file*-nya bernama `JurnalTX` dengan tipe **Windows Batch File**. *File*-nya terlihat seperti berikut:
+5. Lalu, masuk ke dalam *folder* `jurnalTX_v1-0-0_win64` dan temukan *file* `JurnalTX.bat`. Atau jika ekstensi *file* tidak terlihat, *file*-nya bernama `JurnalTX` dengan tipe **Windows Batch File**. *File*-nya terlihat seperti berikut:
 
    <img width="820" height="42" alt="Screenshot from 2026-11-13 12-00-54" src="https://github.com/user-attachments/assets/b8a2ca3c-e33b-4d60-a6ef-10c28cc40b18" />
 
@@ -44,7 +44,7 @@ Langkah-langkah:
 Selanjutnya, buat atau tentukan sebuah *folder* kosong yang akan digunakan sebagai tempat penyimpanan seluruh Catatan dan Jurnal Anda.
 
 > [!CAUTION]
-> - Jangan menjalankan *file* `JurnalTX.bat` dari luar *folder* `jurnalTX_1-0-0_win64`. Hal tersebut dapat menyebabkan aplikasi kehilangan *path* atau pemetaan fungsi dan *file*-*file* yang diperlukan.
+> - Jangan menjalankan *file* `JurnalTX.bat` dari luar *folder* `jurnalTX_v1-0-0_win64`. Hal tersebut dapat menyebabkan aplikasi kehilangan *path* atau pemetaan fungsi dan *file*-*file* yang diperlukan.
 > - *File* `JurnalTX.bat` adalah launcher dari aplikasi utama dan menyiapkan environment untuk aplikasi.
 
 **Integrasi dengan menu Windows**
