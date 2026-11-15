@@ -283,7 +283,7 @@ Direktori tersebut juga digunakan untuk menyimpan *file* `custom.css` dan `setti
 
 Ketentuan ikon kalender:
 
-- Nama file harus `calendar_icon.png`.
+- Nama file harus `calendar_icon10.png`.
 - Ukuran minimal 56 × 58 piksel.
 - Format file PNG.
 
