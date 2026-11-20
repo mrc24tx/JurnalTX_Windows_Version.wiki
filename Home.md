@@ -1,13 +1,13 @@
 # JurnalTX – Desktop Journaling Application for Windows
 
-Latest: **Version 1.1.0**
+Latest: **Version 1.2.0**
 
 <img width="200" height="200" alt="logojurnaltx" src="https://github.com/user-attachments/assets/3aba1629-acb1-4aac-ae92-1756546cc593" style="padding-top:25px; padding-bottom:24px" />
 
 <br>
 <br>
 
-**JurnalTX** is a desktop journaling application ported to run on the Windows operating system. This application is **lightweight**, **simple**, and can be utilized for various personal and private note-taking needs, such as managing assignments, work, projects, personal diaries, and other important records.
+**JurnalTX** is a desktop journaling application ported to run on the Windows operating system. This application is **lightweight**, **simple**, and can be utilized for various personal and private note-taking needs, such as managing assignments, work, projects, personal diaries, and other important records. Orphan files detection and orphan files massive purge.
 
 **Journaling** and **note-taking** are two essential activities that promote organization, track sequential steps, and provide thorough documentation for assignments and projects. Human memory is inherently limited. Many inventors and experts frequently have their personal notes examined to understand their perspectives, discoveries, or life experiences, which often serve as historical or biographical references. Documenting personal growth and positive milestones along life's journey also becomes a cherished form of memorabilia. All of this can be seamlessly accomplished using the JurnalTX Application.
 
@@ -22,6 +22,7 @@ Please visit the **Releases** page to download the available version of the appl
 <br>
 
 ---
+
 ## Installation
 
 JurnalTX is distributed as a ***Standalone*** package, meaning it does not require a traditional installation process (*Portable Folder*).
@@ -31,12 +32,12 @@ Follow these steps:
 1. Download the **.zip** file from [https://github.com/mrc24tx/JurnalTX_Windows_Version/releases](https://github.com/mrc24tx/JurnalTX_Windows_Version/releases).
 
 > [!NOTE]
-> For example, version 1.1.0 --> `jurnaltx_1.1.0_windows_x64.zip`
+> For example, version 1.2.0 --> `jurnaltx_1.2.0_windows_x64.zip`
 
 2. Extract the downloaded archive.
-3. Open the `jurnaltx_v1.1.0_windows_x64` folder.
-4. Move the `jurnalTX_1-0-0_win64` folder to your preferred directory.
-5. Next, open the `jurnalTX_v1-1-0_win64` folder and locate the `JurnalTX.bat` file. If file extensions are hidden on your system, the file will appear as `JurnalTX` with the type **Windows Batch File**. The file appears as follows:
+3. Open the `jurnaltx_v1.2.0_windows_x64` folder.
+4. Move the `jurnalTX_1-2-0_win64` folder to your preferred directory.
+5. Next, open the `jurnalTX_v1-2-0_win64` folder and locate the `JurnalTX.bat` file. If file extensions are hidden on your system, the file will appear as `JurnalTX` with the type **Windows Batch File**. The file appears as follows:
 
    <img width="820" height="42" alt="Screenshot from 2026-11-13 12-00-54" src="https://github.com/user-attachments/assets/b8a2ca3c-e33b-4d60-a6ef-10c28cc40b18" />
 
@@ -45,7 +46,7 @@ Follow these steps:
 Subsequently, create or designate an empty folder to serve as the storage directory for all your Notes and Journals.
 
 > [!CAUTION]
-> - Do not execute the `JurnalTX.bat` file from outside the `jurnalTX_v1-0-0_win64` folder. Doing so may cause the application to lose its directory paths or the mapping of required functions and files.
+> - Do not execute the `JurnalTX.bat` file from outside the `jurnalTX_v1-2-0_win64` folder. Doing so may cause the application to lose its directory paths or the mapping of required functions and files.
 > - The `JurnalTX.bat` file acts as the main launcher and configures the necessary runtime environment for the application.
 
 **Windows Menu Integration**
@@ -370,13 +371,22 @@ You can click the **Copy Raw Text Link** button to copy the Markdown link for an
 
 You can also click the **Delete File** button to permanently remove a file from the `Assets` folder.
 
+You can also click the **Purge** button to massive deletion all files that detected as the orphan file. *(Version 1.2.0)*
+
 > [!CAUTION]
 > - Once deleted, files cannot be recovered (*undo* is not supported).
 > - Please utilize this feature with caution.
 
 ---
 
-### 20. Settings and Interface Customization
+### 20. Centralized Uncomplete Task (Version 1.2.0)
+
+All uncompleted tasks on journals or notes, can be seen on Task List. Its checkbox can be clicked to declare it as completed task and automatically synchronized at its source page.
+
+---
+
+
+### 22. Settings and Interface Customization
 
 Located above the note search bar is the **Settings** icon.
 
@@ -384,7 +394,19 @@ Click this icon to customize the interface color scheme and configure applicatio
 
 ---
 
-### 21. Theme Customization (Advanced)
+### 23. PDF Exporting for Journals or Notes (Version 1.2.0)
+
+On the opened page, Journal or Note, can be exported to PDF from right click menu.
+
+---
+
+### 24. Song Player (Version 1.2.0)
+
+While you are typing, you can play your favorite songs which you have put in `Songs` folder. There is a bar which contains standard music player buttons such as Play, Pause, Next, Previous, Stop, and the song title.
+
+---
+
+### 25. Theme Customization (Advanced)
 
 You can install custom editor themes using custom XML *files*.
 
@@ -423,7 +445,7 @@ The application is developed using the Python programming language and its suppo
 
 ## Support and Development
 
-JurnalTX version 1.1.0 is available **100% free and private** for personal use.
+JurnalTX version 1.2.0 is available **100% free and private** for personal use.
 
 If you have suggestions, feedback, bug reports, or would like to share your experience using the application, please submit them via the **Issues** tab on GitHub:
 
@@ -442,7 +464,6 @@ If you find JurnalTX helpful and wish to show appreciation for its ongoing devel
 Your support serves as great motivation to continue maintaining and improving the JurnalTX Application.
 
 ---
-
 
 > [!TIP]
 > **Enjoy documenting your important moments privately, freely, and in style.**
