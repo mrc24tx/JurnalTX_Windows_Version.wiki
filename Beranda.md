@@ -1,6 +1,6 @@
 # JurnalTX – Aplikasi Jurnal Versi Desktop Windows
 
-Latest: **Versi 1.1.0**
+Latest: **Versi 1.2.0**
 
 <img width="200" height="200" alt="logojurnaltx" src="https://github.com/user-attachments/assets/3aba1629-acb1-4aac-ae92-1756546cc593" style="pading-top:25; padding-bottom:24" />
 
@@ -14,6 +14,7 @@ Latest: **Versi 1.1.0**
 <br>
 
 ---
+
 ## Download
 Silakan kunjungi halaman **Releases** untuk mengunduh versi aplikasi yang tersedia. Klik link berikut:
 
@@ -22,6 +23,7 @@ Silakan kunjungi halaman **Releases** untuk mengunduh versi aplikasi yang tersed
 <br>
 
 ---
+
 ## Instalasi
 
 JurnalTX tersedia dalam bentuk ***Standalone***, sehingga tidak memerlukan proses instalasi seperti aplikasi pada umumnya (*Portable Folder*).
@@ -30,11 +32,11 @@ Langkah-langkah:
 
 1. Unduh *file* **.zip** dari halaman [https://github.com/mrc24tx/JurnalTX_Windows_Version/releases](https://github.com/mrc24tx/JurnalTX_Windows_Version/releases).
 > [!NOTE]
-> Misal, versi 1.1.0 --> `jurnaltx_1.1.0_windows_x64.zip`
+> Misal, versi 1.2.0 --> `jurnaltx_1.2.0_windows_x64.zip`
 2. Ekstrak unduhan.
-3. Masuk ke dalam *folder* `jurnaltx_v1.1.0_windows_x64`.
-4. Pindahkan *folder* `jurnalTX_1-0-0_win64` ke direktori yang Anda inginkan.
-5. Lalu, masuk ke dalam *folder* `jurnalTX_v1-1-0_win64` dan temukan *file* `JurnalTX.bat`. Atau jika ekstensi *file* tidak terlihat, *file*-nya bernama `JurnalTX` dengan tipe **Windows Batch File**. *File*-nya terlihat seperti berikut:
+3. Masuk ke dalam *folder* `jurnaltx_v1.2.0_windows_x64`.
+4. Pindahkan *folder* `jurnalTX_1-2-0_win64` ke direktori yang Anda inginkan.
+5. Lalu, masuk ke dalam *folder* `jurnalTX_v1-2-0_win64` dan temukan *file* `JurnalTX.bat`. Atau jika ekstensi *file* tidak terlihat, *file*-nya bernama `JurnalTX` dengan tipe **Windows Batch File**. *File*-nya terlihat seperti berikut:
 
    <img width="820" height="42" alt="Screenshot from 2026-11-13 12-00-54" src="https://github.com/user-attachments/assets/b8a2ca3c-e33b-4d60-a6ef-10c28cc40b18" />
 
@@ -44,7 +46,7 @@ Langkah-langkah:
 Selanjutnya, buat atau tentukan sebuah *folder* kosong yang akan digunakan sebagai tempat penyimpanan seluruh Catatan dan Jurnal Anda.
 
 > [!CAUTION]
-> - Jangan menjalankan *file* `JurnalTX.bat` dari luar *folder* `jurnalTX_v1-0-0_win64`. Hal tersebut dapat menyebabkan aplikasi kehilangan *path* atau pemetaan fungsi dan *file*-*file* yang diperlukan.
+> - Jangan menjalankan *file* `JurnalTX.bat` dari luar *folder* `jurnalTX_v1-2-0_win64`. Hal tersebut dapat menyebabkan aplikasi kehilangan *path* atau pemetaan fungsi dan *file*-*file* yang diperlukan.
 > - *File* `JurnalTX.bat` adalah launcher dari aplikasi utama dan menyiapkan environment untuk aplikasi.
 
 **Integrasi dengan menu Windows**
@@ -54,6 +56,7 @@ Anda dapat membuat *file* shortcut ke `JurnalTX.bat` agar aplikasi JurnalTX tamp
 <br>
 
 ---
+
 ## Fitur Aplikasi
 
 JurnalTX dilengkapi dengan berbagai fitur untuk menunjang kegiatan pencatatan dan *journaling* seperti:
@@ -369,14 +372,28 @@ Anda dapat menekan tombol Salin link teks mentah untuk menggunakan link terhadap
 
 Anda dapat menekan tombol Hapus File untuk menghapus file dari folder Assets.
 
+Anda juga dapat menekan tombol Purge, untuk penghapusan massal file-file tidak tertaut. (Versi 1.2.0)
+
 [!CAUTION]:
 >- File yang sudah dihapus tidak dapat di-*undo*.
 >- Pergunakan fitur ini dengan hati-hati.
 
 ---
 
+### 20. Daftar Tugas Terpusat (Versi 1.2.0)
 
-### 20. Pengaturan dan Kustomisasi Tampilan
+Seluruh tugas yang belum selesai di seluruh jurnal atau catatan dapat dilihat pada halaman **Task List**. Dapat diklik untuk menyatakan sebagai tugas yang sudah selesai dan otomatis sikron dengan task pada halaman catatan atau jurnal bersangkutan.
+
+---
+
+### 21. Pemutar Lagu (Versi 1.2.0)
+
+Ketika anda mengetik, anda bisa memutar lagu favorit yang telah anda masukkan ke folder `Songs`. Terdapat bar yang berisi tombol standar dari music player seperti Play, Pause, Stop, Next, Previous, dan judul lagu yang sedang diputar.
+
+---
+
+
+### 22. Pengaturan dan Kustomisasi Tampilan
 
 Di atas kolom pencarian catatan terdapat ikon **Pengaturan**.
 
@@ -384,8 +401,14 @@ Klik ikon tersebut untuk melakukan kustomisasi warna tampilan dan pengaturan apl
 
 ---
 
+### 23. Ekspor Jurnal dan Catatan ke PDF (Versi 1.2.0)
 
-### 21. Kustomisasi Tema (Advanced Custom)
+Pada halaman yang sedang terbuka, baik halaman Jurnal atau Catatan, dapat diekspor ke PDF dengan cara klik kanan dan pilih **Export to PDF**.
+
+---
+
+
+### 24. Kustomisasi Tema (Advanced Custom)
 
 Anda dapat menambahkan tema sendiri menggunakan *file* XML kustom.
 
@@ -424,7 +447,7 @@ Aplikasi ini dibangun menggunakan bahasa pemrograman python dan library pendukun
 
 ## Dukungan dan Pengembangan
 
-JurnalTX versi 1.1.0 tersedia **100% gratis dan privat** untuk digunakan.
+JurnalTX versi 1.2.0 tersedia **100% gratis dan privat** untuk digunakan.
 
 Jika anda memiliki saran, masukan, laporan masalah, atau pengalaman selama menggunakan aplikasi ini, silakan menyampaikannya melalui tab **Issues** pada GitHub.
 
@@ -444,7 +467,7 @@ Dukungan Anda menjadi salah satu motivasi untuk terus mengelola dan mengembangka
 
 ---
 
-Watch On Youtube:
+Lihat di Youtube tentang standar pemakaian v1.0.0:
 
 ### TUTORIAL - INSTALASI N CARA PAKAI APLIKASI GRATIS JURNALTX | APLIKASI NOTES LEBIH RINGAN DARI LOGSEQ
 
