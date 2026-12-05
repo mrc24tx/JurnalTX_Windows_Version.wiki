@@ -386,14 +386,8 @@ Seluruh tugas yang belum selesai di seluruh jurnal atau catatan dapat dilihat pa
 
 ---
 
-### 21. Pemutar Lagu (Versi 1.2.0)
 
-Ketika anda mengetik, anda bisa memutar lagu favorit yang telah anda masukkan ke folder `Songs`. Terdapat bar yang berisi tombol standar dari music player seperti Play, Pause, Stop, Next, Previous, dan judul lagu yang sedang diputar.
-
----
-
-
-### 22. Pengaturan dan Kustomisasi Tampilan
+### 21. Pengaturan dan Kustomisasi Tampilan
 
 Di atas kolom pencarian catatan terdapat ikon **Pengaturan**.
 
@@ -401,14 +395,34 @@ Klik ikon tersebut untuk melakukan kustomisasi warna tampilan dan pengaturan apl
 
 ---
 
-### 23. Ekspor Jurnal dan Catatan ke PDF (Versi 1.2.0)
+### 22. Ekspor Jurnal dan Catatan ke PDF (Versi 1.2.0)
 
 Pada halaman yang sedang terbuka, baik halaman Jurnal atau Catatan, dapat diekspor ke PDF dengan cara klik kanan dan pilih **Export to PDF**.
+
+Pemisah halaman (Page Break) dan nomor halaman (Versi 1.3.0).
+
+---
+
+### 23. Ekspor Jurnal dan Catatan ke HTML (Versi 1.3.0)
+
+Pada halaman yang sedang terbuka, baik halaman Jurnal atau Catatan, dapat diekspor ke HTML dengan cara klik kanan dan pilih **Export to HTML**.
+
+File HTML ini dapat langsung diletakkan pada website atau blog anda.
+
+---
+
+### 24. Pemutar Lagu (Versi 1.2.0)
+
+Ketika anda mengetik, anda bisa memutar lagu favorit yang telah anda masukkan ke folder `Songs`. Terdapat bar yang berisi tombol standar dari music player seperti Play, Pause, Stop, Next, Previous, dan judul lagu yang sedang diputar.
+
+> [!NOTE]
+> Audio Format supported:
+> `MP3, OGG, OGX, OGA, M4A, AAC, WMA, OPUS, FLAC, WAV, WV, ALAC, APE, TTA, AIFF` (Versi 1.3.0).
 
 ---
 
 
-### 24. Kustomisasi Tema (Advanced Custom)
+### 25. Kustomisasi Tema (Advanced Custom)
 
 Anda dapat menambahkan tema sendiri menggunakan *file* XML kustom.
 
@@ -447,7 +461,7 @@ Aplikasi ini dibangun menggunakan bahasa pemrograman python dan library pendukun
 
 ## Dukungan dan Pengembangan
 
-JurnalTX versi 1.2.0 tersedia **100% gratis dan privat** untuk digunakan.
+JurnalTX Versi 1.3.0 tersedia **100% gratis dan privat** untuk digunakan.
 
 Jika anda memiliki saran, masukan, laporan masalah, atau pengalaman selama menggunakan aplikasi ini, silakan menyampaikannya melalui tab **Issues** pada GitHub.
 
