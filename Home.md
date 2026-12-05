@@ -1,13 +1,13 @@
 # JurnalTX – Desktop Journaling Application for Windows
 
-Latest: **Version 1.2.0**
+Latest: **Version 1.3.0**
 
 <img width="200" height="200" alt="logojurnaltx" src="https://github.com/user-attachments/assets/3aba1629-acb1-4aac-ae92-1756546cc593" style="padding-top:25px; padding-bottom:24px" />
 
 <br>
 <br>
 
-**JurnalTX** is a desktop journaling application ported to run on the Windows operating system. This application is **lightweight**, **simple**, and can be utilized for various personal and private note-taking needs, such as managing assignments, work, projects, personal diaries, and other important records. Orphan files detection and orphan files massive purge.
+**JurnalTX** is a desktop journaling application ported to run on the Windows operating system. This application is **lightweight**, **simple**, and can be utilized for various personal and private note-taking needs, such as managing assignments, work, projects, personal diaries, and other important records.
 
 **Journaling** and **note-taking** are two essential activities that promote organization, track sequential steps, and provide thorough documentation for assignments and projects. Human memory is inherently limited. Many inventors and experts frequently have their personal notes examined to understand their perspectives, discoveries, or life experiences, which often serve as historical or biographical references. Documenting personal growth and positive milestones along life's journey also becomes a cherished form of memorabilia. All of this can be seamlessly accomplished using the JurnalTX Application.
 
@@ -32,12 +32,12 @@ Follow these steps:
 1. Download the **.zip** file from [https://github.com/mrc24tx/JurnalTX_Windows_Version/releases](https://github.com/mrc24tx/JurnalTX_Windows_Version/releases).
 
 > [!NOTE]
-> For example, version 1.2.0 --> `jurnaltx_1.2.0_windows_x64.zip`
+> For example, version 1.3.0 --> `jurnaltx_1.3.0_windows_x64.zip`
 
 2. Extract the downloaded archive.
-3. Open the `jurnaltx_v1.2.0_windows_x64` folder.
-4. Move the `jurnalTX_1-2-0_win64` folder to your preferred directory.
-5. Next, open the `jurnalTX_v1-2-0_win64` folder and locate the `JurnalTX.bat` file. If file extensions are hidden on your system, the file will appear as `JurnalTX` with the type **Windows Batch File**. The file appears as follows:
+3. Open the `jurnaltx_v1.3.0_windows_x64` folder.
+4. Move the `jurnalTX_1-3-0_win64` folder to your preferred directory.
+5. Next, open the `jurnalTX_v1-3-0_win64` folder and locate the `JurnalTX.bat` file. If file extensions are hidden on your system, the file will appear as `JurnalTX` with the type **Windows Batch File**. The file appears as follows:
 
    <img width="820" height="42" alt="Screenshot from 2026-11-13 12-00-54" src="https://github.com/user-attachments/assets/b8a2ca3c-e33b-4d60-a6ef-10c28cc40b18" />
 
@@ -46,7 +46,7 @@ Follow these steps:
 Subsequently, create or designate an empty folder to serve as the storage directory for all your Notes and Journals.
 
 > [!CAUTION]
-> - Do not execute the `JurnalTX.bat` file from outside the `jurnalTX_v1-2-0_win64` folder. Doing so may cause the application to lose its directory paths or the mapping of required functions and files.
+> - Do not execute the `JurnalTX.bat` file from outside the `jurnalTX_v1-3-0_win64` folder. Doing so may cause the application to lose its directory paths or the mapping of required functions and files.
 > - The `JurnalTX.bat` file acts as the main launcher and configures the necessary runtime environment for the application.
 
 **Windows Menu Integration**
@@ -386,7 +386,7 @@ All uncompleted tasks on journals or notes, can be seen on Task List. Its checkb
 ---
 
 
-### 22. Settings and Interface Customization
+### 21. Settings and Interface Customization
 
 Located above the note search bar is the **Settings** icon.
 
@@ -394,15 +394,29 @@ Click this icon to customize the interface color scheme and configure applicatio
 
 ---
 
-### 23. PDF Exporting for Journals or Notes (Version 1.2.0)
+### 22. PDF Exporting for Journals or Notes (Version 1.2.0)
 
 On the opened page, Journal or Note, can be exported to PDF from right click menu.
+
+Page break and page number (version 1.3.0).
+
+---
+
+### 23. HTML Exporting for Journals or Notes (Version 1.3.0)
+
+On the opened page, Journal or Note, can be exported to HTML from right click menu.
+
+This HTML file can be directly placed on your website or blog.
 
 ---
 
 ### 24. Song Player (Version 1.2.0)
 
 While you are typing, you can play your favorite songs which you have put in `Songs` folder. There is a bar which contains standard music player buttons such as Play, Pause, Next, Previous, Stop, and the song title.
+
+> [!NOTE]
+> Audio Format supported:
+> `MP3, OGG, OGX, OGA, M4A, AAC, WMA, OPUS, FLAC, WAV, WV, ALAC, APE, TTA, AIFF` (Version 1.3.0).
 
 ---
 
