@@ -1,6 +1,6 @@
 # JurnalTX – Desktop Journaling Application for Windows
 
-Latest: **Version 1.3.0**
+Latest: **Version 1.4.0**
 
 <img width="200" height="200" alt="logojurnaltx" src="https://github.com/user-attachments/assets/3aba1629-acb1-4aac-ae92-1756546cc593" style="padding-top:25px; padding-bottom:24px" />
 
@@ -32,12 +32,12 @@ Follow these steps:
 1. Download the **.zip** file from [https://github.com/mrc24tx/JurnalTX_Windows_Version/releases](https://github.com/mrc24tx/JurnalTX_Windows_Version/releases).
 
 > [!NOTE]
-> For example, version 1.3.0 --> `jurnaltx_1.3.0_windows_x64.zip`
+> For example, version 1.4.0 --> `jurnaltx_1.4.0_windows_x64.zip`
 
 2. Extract the downloaded archive.
-3. Open the `jurnaltx_v1.3.0_windows_x64` folder.
-4. Move the `jurnalTX_1-3-0_win64` folder to your preferred directory.
-5. Next, open the `jurnalTX_v1-3-0_win64` folder and locate the `JurnalTX.bat` file. If file extensions are hidden on your system, the file will appear as `JurnalTX` with the type **Windows Batch File**. The file appears as follows:
+3. Open the `jurnaltx_v1.4.0_windows_x64` folder.
+4. Move the `jurnalTX_1-4-0_win64` folder to your preferred directory.
+5. Next, open the `jurnalTX_v1-4-0_win64` folder and locate the `JurnalTX.bat` file. If file extensions are hidden on your system, the file will appear as `JurnalTX` with the type **Windows Batch File**. The file appears as follows:
 
    <img width="820" height="42" alt="Screenshot from 2026-11-13 12-00-54" src="https://github.com/user-attachments/assets/b8a2ca3c-e33b-4d60-a6ef-10c28cc40b18" />
 
@@ -46,7 +46,7 @@ Follow these steps:
 Subsequently, create or designate an empty folder to serve as the storage directory for all your Notes and Journals.
 
 > [!CAUTION]
-> - Do not execute the `JurnalTX.bat` file from outside the `jurnalTX_v1-3-0_win64` folder. Doing so may cause the application to lose its directory paths or the mapping of required functions and files.
+> - Do not execute the `JurnalTX.bat` file from outside the `jurnalTX_v1-4-0_win64` folder. Doing so may cause the application to lose its directory paths or the mapping of required functions and files.
 > - The `JurnalTX.bat` file acts as the main launcher and configures the necessary runtime environment for the application.
 
 **Windows Menu Integration**
@@ -208,6 +208,8 @@ Replace `VARIABLE` with any of the following supported keywords:
 - IDEA
 - ASK
 - RESULT
+- SUMMARY
+- CONCLUSION
 
 **Indonesian VARIABLE:**
 
@@ -219,6 +221,8 @@ Replace `VARIABLE` with any of the following supported keywords:
 - IDE
 - TANYA
 - HASIL
+- RINGKASAN
+- KESIMPULAN
 
 > [!IMPORTANT]
 > Alerts will not render properly if **any other character precedes** the `>` symbol at the beginning of the line.
@@ -340,7 +344,7 @@ Consequently, all your journal entries and notes are preserved as standard Markd
 
 ---
 
-### 17. Full-Text Search Across Journals and Notes (Version 1.1.0)
+### 17. Full-Text Search Across Journals and Notes
 
 As your collection of notes and journals grows, you can perform a global text search across all entries by clicking the **Scrapping Text** button.
 
@@ -363,7 +367,7 @@ Even if an upload link is removed from a note or the entire note page is deleted
 
 ---
 
-### 19. File List and Link Validation (Version 1.1.0)
+### 19. File List and Link Validation
 
 You can inspect all files stored within the `Assets` folder by clicking the **Daftar File** (File List) button. This directs you to an overview page displaying every file in the `Assets` directory, complete with an automated check indicating which Journal or Note titles currently reference each file. If a file is orphaned (not linked to any Journal or Note), a broken link emoji (⛓️‍💥) will be displayed next to it.
 
@@ -371,7 +375,7 @@ You can click the **Copy Raw Text Link** button to copy the Markdown link for an
 
 You can also click the **Delete File** button to permanently remove a file from the `Assets` folder.
 
-You can also click the **Purge** button to massive deletion all files that detected as the orphan file. *(Version 1.2.0)*
+You can also click the **Purge** button to massive deletion all files that detected as the orphan file.
 
 > [!CAUTION]
 > - Once deleted, files cannot be recovered (*undo* is not supported).
@@ -379,7 +383,7 @@ You can also click the **Purge** button to massive deletion all files that detec
 
 ---
 
-### 20. Centralized Uncomplete Task (Version 1.2.0)
+### 20. Centralized Uncomplete Task
 
 All uncompleted tasks on journals or notes, can be seen on Task List. Its checkbox can be clicked to declare it as completed task and automatically synchronized at its source page.
 
@@ -394,15 +398,15 @@ Click this icon to customize the interface color scheme and configure applicatio
 
 ---
 
-### 22. PDF Exporting for Journals or Notes (Version 1.2.0)
+### 22. PDF Exporting for Journals or Notes
 
 On the opened page, Journal or Note, can be exported to PDF from right click menu.
 
-Page break and page number (version 1.3.0).
+Page break and page number.
 
 ---
 
-### 23. HTML Exporting for Journals or Notes (Version 1.3.0)
+### 23. HTML Exporting for Journals or Notes
 
 On the opened page, Journal or Note, can be exported to HTML from right click menu.
 
@@ -410,17 +414,23 @@ This HTML file can be directly placed on your website or blog.
 
 ---
 
-### 24. Song Player (Version 1.2.0)
+### 24. Song Player
 
 While you are typing, you can play your favorite songs which you have put in `Songs` folder. There is a bar which contains standard music player buttons such as Play, Pause, Next, Previous, Stop, and the song title.
 
 > [!NOTE]
 > Audio Format supported:
-> `MP3, OGG, OGX, OGA, M4A, AAC, WMA, OPUS, FLAC, WAV, WV, ALAC, APE, TTA, AIFF` (Version 1.3.0).
+> `MP3, OGG, OGX, OGA, M4A, AAC, WMA, OPUS, FLAC, WAV, WV, ALAC, APE, TTA, AIFF, DSF`.
 
 ---
 
-### 25. Theme Customization (Advanced)
+### 25. Graph View
+
+You can easily see your journals and notes in nodes and its each linking. It helps to identify the linking tracks of your journals and notes. It may helps you to consider the relationship of what you have written, to find a solution or an idea.
+
+---
+
+### 26. Theme Customization (Advanced)
 
 You can install custom editor themes using custom XML *files*.
 
@@ -459,7 +469,7 @@ The application is developed using the Python programming language and its suppo
 
 ## Support and Development
 
-JurnalTX version 1.2.0 is available **100% free and private** for personal use.
+JurnalTX version 1.4.0 is available **100% free and private** for personal use.
 
 If you have suggestions, feedback, bug reports, or would like to share your experience using the application, please submit them via the **Issues** tab on GitHub:
 
