@@ -1,6 +1,6 @@
 # JurnalTX – Aplikasi Jurnal Versi Desktop Windows
 
-Latest: **Versi 1.2.0**
+Latest: **Versi 1.4.0**
 
 <img width="200" height="200" alt="logojurnaltx" src="https://github.com/user-attachments/assets/3aba1629-acb1-4aac-ae92-1756546cc593" style="pading-top:25; padding-bottom:24" />
 
@@ -32,11 +32,11 @@ Langkah-langkah:
 
 1. Unduh *file* **.zip** dari halaman [https://github.com/mrc24tx/JurnalTX_Windows_Version/releases](https://github.com/mrc24tx/JurnalTX_Windows_Version/releases).
 > [!NOTE]
-> Misal, versi 1.2.0 --> `jurnaltx_1.2.0_windows_x64.zip`
+> Misal, versi 1.4.0 --> `jurnaltx_1.4.0_windows_x64.zip`
 2. Ekstrak unduhan.
-3. Masuk ke dalam *folder* `jurnaltx_v1.2.0_windows_x64`.
-4. Pindahkan *folder* `jurnalTX_1-2-0_win64` ke direktori yang Anda inginkan.
-5. Lalu, masuk ke dalam *folder* `jurnalTX_v1-2-0_win64` dan temukan *file* `JurnalTX.bat`. Atau jika ekstensi *file* tidak terlihat, *file*-nya bernama `JurnalTX` dengan tipe **Windows Batch File**. *File*-nya terlihat seperti berikut:
+3. Masuk ke dalam *folder* `jurnaltx_v1.4.0_windows_x64`.
+4. Pindahkan *folder* `jurnalTX_1-4-0_win64` ke direktori yang Anda inginkan.
+5. Lalu, masuk ke dalam *folder* `jurnalTX_v1-4-0_win64` dan temukan *file* `JurnalTX.bat`. Atau jika ekstensi *file* tidak terlihat, *file*-nya bernama `JurnalTX` dengan tipe **Windows Batch File**. *File*-nya terlihat seperti berikut:
 
    <img width="820" height="42" alt="Screenshot from 2026-11-13 12-00-54" src="https://github.com/user-attachments/assets/b8a2ca3c-e33b-4d60-a6ef-10c28cc40b18" />
 
@@ -46,7 +46,7 @@ Langkah-langkah:
 Selanjutnya, buat atau tentukan sebuah *folder* kosong yang akan digunakan sebagai tempat penyimpanan seluruh Catatan dan Jurnal Anda.
 
 > [!CAUTION]
-> - Jangan menjalankan *file* `JurnalTX.bat` dari luar *folder* `jurnalTX_v1-2-0_win64`. Hal tersebut dapat menyebabkan aplikasi kehilangan *path* atau pemetaan fungsi dan *file*-*file* yang diperlukan.
+> - Jangan menjalankan *file* `JurnalTX.bat` dari luar *folder* `jurnalTX_v1-4-0_win64`. Hal tersebut dapat menyebabkan aplikasi kehilangan *path* atau pemetaan fungsi dan *file*-*file* yang diperlukan.
 > - *File* `JurnalTX.bat` adalah launcher dari aplikasi utama dan menyiapkan environment untuk aplikasi.
 
 **Integrasi dengan menu Windows**
@@ -341,7 +341,7 @@ Dengan demikian, data jurnal dan data catatan anda tersimpan sebagai *file* Mark
 
 ---
 
-### 17. Pencarian Teks Tertentu Di Jurnal dan Catatan (Versi 1.1.0)
+### 17. Pencarian Teks Tertentu Di Jurnal dan Catatan
 
 Ketika catatan atau jurnal yang sudah semakin banyak, maka terdapat fitur pencarian teks pada seluruh Jurnal dan Catatan dengan menekan tombol **Scrapping Text**.
 
@@ -364,7 +364,7 @@ Meskipun link upload di dalam catatan sudah dihapus atau halaman catatan telah d
 
 ---
 
-### 19. Daftar File dan Validitas Link (Versi 1.1.0)
+### 19. Daftar File dan Validitas Link
 
 Anda dapat memeriksa file apa saja pada folder Assets dengan menekan tombol **Daftar File**. Anda akan diarahkan ke halaman Daftar Teks yang menampilkan seluruh file yang berada di folder Assets, sekaligus pemeriksaan otomatis file tersebut memiliki link di Jurnal atau Catatan dengan judul apa. Jika terdapat file yang tidak terhubung dengan Jurnal atau Catatan apapun, maka akan muncul emoji link broken ⛓️‍💥.
 
@@ -372,7 +372,7 @@ Anda dapat menekan tombol Salin link teks mentah untuk menggunakan link terhadap
 
 Anda dapat menekan tombol Hapus File untuk menghapus file dari folder Assets.
 
-Anda juga dapat menekan tombol Purge, untuk penghapusan massal file-file tidak tertaut. (Versi 1.2.0)
+Anda juga dapat menekan tombol Purge, untuk penghapusan massal file-file tidak tertaut.
 
 [!CAUTION]:
 >- File yang sudah dihapus tidak dapat di-*undo*.
@@ -380,7 +380,7 @@ Anda juga dapat menekan tombol Purge, untuk penghapusan massal file-file tidak t
 
 ---
 
-### 20. Daftar Tugas Terpusat (Versi 1.2.0)
+### 20. Daftar Tugas Terpusat
 
 Seluruh tugas yang belum selesai di seluruh jurnal atau catatan dapat dilihat pada halaman **Task List**. Dapat diklik untuk menyatakan sebagai tugas yang sudah selesai dan otomatis sikron dengan task pada halaman catatan atau jurnal bersangkutan.
 
@@ -395,15 +395,15 @@ Klik ikon tersebut untuk melakukan kustomisasi warna tampilan dan pengaturan apl
 
 ---
 
-### 22. Ekspor Jurnal dan Catatan ke PDF (Versi 1.2.0)
+### 22. Ekspor Jurnal dan Catatan ke PDF
 
 Pada halaman yang sedang terbuka, baik halaman Jurnal atau Catatan, dapat diekspor ke PDF dengan cara klik kanan dan pilih **Export to PDF**.
 
-Pemisah halaman (Page Break) dan nomor halaman (Versi 1.3.0).
+Pemisah halaman (Page Break) dan nomor halaman.
 
 ---
 
-### 23. Ekspor Jurnal dan Catatan ke HTML (Versi 1.3.0)
+### 23. Ekspor Jurnal dan Catatan ke HTML
 
 Pada halaman yang sedang terbuka, baik halaman Jurnal atau Catatan, dapat diekspor ke HTML dengan cara klik kanan dan pilih **Export to HTML**.
 
@@ -411,18 +411,24 @@ File HTML ini dapat langsung diletakkan pada website atau blog anda.
 
 ---
 
-### 24. Pemutar Lagu (Versi 1.2.0)
+### 24. Pemutar Audio
 
-Ketika anda mengetik, anda bisa memutar lagu favorit yang telah anda masukkan ke folder `Songs`. Terdapat bar yang berisi tombol standar dari music player seperti Play, Pause, Stop, Next, Previous, dan judul lagu yang sedang diputar.
+Ketika anda mengetik, anda bisa memutar lagu favorit yang telah anda masukkan ke folder `Songs`. Atau mendengarkan hasil rekaman meeting atau studi. Terdapat bar yang berisi tombol standar dari music player seperti Play, Pause, Stop, Next, Previous, dan judul lagu yang sedang diputar.
 
 > [!NOTE]
-> Audio Format supported:
-> `MP3, OGG, OGX, OGA, M4A, AAC, WMA, OPUS, FLAC, WAV, WV, ALAC, APE, TTA, AIFF` (Versi 1.3.0).
+> Audio Format yang disupport aplikasi:
+> `MP3, OGG, OGX, OGA, M4A, AAC, WMA, OPUS, FLAC, WAV, WV, ALAC, APE, TTA, AIFF, DSF`.
+
+---
+
+### 25. Graph View
+
+Fitur ini memperlihatkan jurnal dan catatan dalam tampilan node dan garis hubungannya. Fitur ini membantu untuk identifikasi jalur hubungan (linking) antar jurnal dan catatan anda dalam tampilan grafis. Diharapkan juga dapat membantu menemukan hubungan dari apa yang anda telah tulis, untuk mencari solusi atau ide baru.
 
 ---
 
 
-### 25. Kustomisasi Tema (Advanced Custom)
+### 26. Kustomisasi Tema (Advanced Custom)
 
 Anda dapat menambahkan tema sendiri menggunakan *file* XML kustom.
 
@@ -461,7 +467,7 @@ Aplikasi ini dibangun menggunakan bahasa pemrograman python dan library pendukun
 
 ## Dukungan dan Pengembangan
 
-JurnalTX Versi 1.3.0 tersedia **100% gratis dan privat** untuk digunakan.
+JurnalTX Versi 1.4.0 tersedia **100% gratis dan privat** untuk digunakan.
 
 Jika anda memiliki saran, masukan, laporan masalah, atau pengalaman selama menggunakan aplikasi ini, silakan menyampaikannya melalui tab **Issues** pada GitHub.
 
